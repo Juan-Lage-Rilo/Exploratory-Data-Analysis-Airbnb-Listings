@@ -1,0 +1,8 @@
+duckdb
+jupysql
+duckdb-engine
+jupyter
+pandas
+numpy
+matplotlib
+seaborn
