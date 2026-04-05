@@ -1,0 +1,46 @@
+# ================================
+# DATOS — nunca subir datasets
+# ================================
+data/*.csv
+data/*.csv.gz
+data/*.parquet
+data/*.xlsx
+data/*.json
+data/*.geojson
+
+# Excepciones: sí queremos conservar el .gitkeep
+!data/.gitkeep
+
+# ================================
+# PYTHON
+# ================================
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+env/
+venv/
+
+# ================================
+# JUPYTER
+# ================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ================================
+# VARIABLES DE ENTORNO
+# ================================
+.env
+*.env
+
+# ================================
+# SISTEMA OPERATIVO
+# ================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ================================
+# VS CODE
+# ================================
+.vscode/
